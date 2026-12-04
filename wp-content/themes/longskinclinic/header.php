@@ -18,7 +18,7 @@ html { margin-top:0px !important; }
 	<div id="wrapper">
 		<div id="header">
 			<h1><a href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php bloginfo('name'); ?></a></h1>
-			<p>Welcome to <span>Dr. Short Meat Hospital</span></p>
+			<p>Welcome to <span>Dr. Short Hair Hospital</span></p>
 			<div class="hospital-social" aria-label="Social media">
                 <span class="hospital-social-item">
                     <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>

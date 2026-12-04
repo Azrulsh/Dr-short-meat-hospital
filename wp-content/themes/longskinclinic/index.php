@@ -1,7 +1,4 @@
 <?php get_header(); ?>
-		<div id="banner">
-			<div class="hospital-message-banner">A men's GREATEST asset is his Hair!</div>
-		</div>
 		<div id="main" class="clearfix">
 			<div id="columns" class="clearfix">
 				<?php if ( have_posts() ) : while ( have_posts() ) : the_post(); ?>			 

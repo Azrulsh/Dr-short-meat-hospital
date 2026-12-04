@@ -1,6 +1,6 @@
 /*
-Theme Name: Dr. Short Meat Hospital
-Description: A custom theme for Dr. Short Meat Hospital
+Theme Name: Dr. Short Hair Hospital
+Description: A custom theme for Dr. Short Hair Hospital
 Author: RavingCode
 Author URI: http://www.ravingcode.com
 Version: 1.0
@@ -612,3 +612,49 @@ text-decoration:none;
 .twitters span.status {
   font-style: italic;
 }
+
+/* Homepage introduction, services and consultation columns. */
+#columns .hospital-overview {
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:24px;
+    padding:30px 20px 0;
+    box-sizing:border-box;
+}
+#columns .hospital-overview section { min-width:0; }
+#columns .hospital-overview h2 { margin:0 0 18px; line-height:28px; font-size:28px; }
+#columns .hospital-overview h2 small { display:block; line-height:16px; }
+#columns .hospital-overview p { font-size:14px; line-height:21px; }
+#columns .hospital-overview .hospital-team { display:block; width:100%; height:auto; border:0; margin:0 0 15px; }
+#columns .hospital-overview ul { margin:0; padding:0; }
+#columns .hospital-overview li { font-size:14px; font-weight:normal; line-height:20px; padding:10px 0; }
+#columns .hospital-overview table { border-collapse:collapse; font-size:14px; line-height:20px; }
+#columns .hospital-overview td { padding:12px 8px; vertical-align:top; }
+#columns .hospital-overview tr:nth-child(odd) { background:#f3edef; }
+#columns .hospital-overview .consultation-note { margin-top:14px; }
+@media (max-width:640px) {
+    #columns .hospital-overview { grid-template-columns:1fr; }
+}
+/* About page: profile portrait, original room photo and consultation sidebar. */
+#right .about-doctor { width:180px; height:auto; float:left; margin:0 20px 12px 0; }
+#right .about-profile { margin:0 20px 20px; }
+#right .about-profile p { margin:0 0 16px; font-size:14px; line-height:22px; }
+#right .about-profile::after { content:""; display:table; clear:both; }
+#right .about-gallery { margin:0 20px 24px; clear:both; }
+#right .about-gallery figure { margin:0 0 24px; }
+#right .about-gallery .about-room { width:300px; max-width:100%; height:auto; }
+#right .about-gallery figcaption { font:13px/20px Arial,sans-serif; color:#6f797c; margin-top:6px; }
+#left .about-hours dl { margin:20px; font:14px/21px Arial,sans-serif; color:#5a5858; }
+#left .about-hours dt { margin-top:14px; font-weight:bold; }
+#left .about-hours dd { margin:4px 0 0; }
+#left .about-hours dd strong { color:#800020; }
+#left .about-hours p { font-size:14px; line-height:21px; }
+/* Services: subsection headings, bullet list and descriptive paragraphs. */
+#right .hair-services h2 { font:700 16px/23px Arial,sans-serif; margin:18px 20px 12px; }
+#right .hair-services p { font-size:14px; line-height:22px; }
+#right .hair-services ul { padding-left:16px; margin:0 20px 24px 20px; list-style:disc; }
+#right .hair-services ul li { font-size:14px; line-height:22px; margin-bottom:9px; }
+/* Contact map matches the original two-column page layout. */
+#right .hospital-contact-map { margin:0 20px 24px; }
+#right .hospital-contact-map iframe { display:block; width:100%; height:380px; border:0; }
+#right .hospital-contact-map p { margin:14px 0 0; font-size:13px; line-height:20px; }
