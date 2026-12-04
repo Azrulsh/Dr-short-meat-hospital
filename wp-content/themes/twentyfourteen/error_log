@@ -1,3 +1,0 @@
-[06-Mar-2017 18:58:10 Asia/Kuala_Lumpur] PHP Fatal error:  Call to undefined function get_header() in /home/drlongski/public_html/wp-content/themes/twentyfourteen/404.php on line 10
-[26-Sep-2017 23:44:45 UTC] PHP Fatal error:  Call to undefined function get_header() in /home/drlongski/public_html/wp-content/themes/twentyfourteen/404.php on line 10
-[11-Oct-2017 13:49:03 UTC] PHP Fatal error:  Call to undefined function get_header() in /home/drlongski/public_html/wp-content/themes/twentyfourteen/404.php on line 10
