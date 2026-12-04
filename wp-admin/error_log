@@ -1,0 +1,13 @@
+[04-Jan-2017 12:47:29 Asia/Kuala_Lumpur] PHP Fatal error:  Call to undefined function __() in /home/drlongski/public_html/wp-admin/menu.php on line 23
+[10-Nov-2017 00:39:57 UTC] PHP Fatal error:  Class 'wpdb' not found in /home/drlongski/public_html/wp-includes/load.php on line 371
+[17-Nov-2017 00:04:34 UTC] PHP Fatal error:  Class 'wpdb' not found in /home/drlongski/public_html/wp-includes/load.php on line 371
+[22-Nov-2017 17:13:26 UTC] PHP Fatal error:  Class 'wpdb' not found in /home/drlongski/public_html/wp-includes/load.php on line 371
+[25-Nov-2017 03:53:20 UTC] PHP Fatal error:  Class 'wpdb' not found in /home/drlongski/public_html/wp-includes/load.php on line 371
+[25-Nov-2017 03:53:24 UTC] PHP Fatal error:  Class 'wpdb' not found in /home/drlongski/public_html/wp-includes/load.php on line 371
+[27-Nov-2017 18:26:14 UTC] PHP Fatal error:  Class 'wpdb' not found in /home/drlongski/public_html/wp-includes/load.php on line 371
+[28-Nov-2017 14:32:36 UTC] PHP Fatal error:  Class 'wpdb' not found in /home/drlongski/public_html/wp-includes/load.php on line 371
+[10-Dec-2017 13:12:09 UTC] PHP Fatal error:  Class 'wpdb' not found in /home/drlongski/public_html/wp-includes/load.php on line 371
+[11-Dec-2017 17:44:33 UTC] PHP Fatal error:  Class 'wpdb' not found in /home/drlongski/public_html/wp-includes/load.php on line 371
+[11-Dec-2017 23:58:40 UTC] PHP Fatal error:  Class 'wpdb' not found in /home/drlongski/public_html/wp-includes/load.php on line 371
+[14-Dec-2017 15:27:55 UTC] PHP Fatal error:  Class 'wpdb' not found in /home/drlongski/public_html/wp-includes/load.php on line 371
+[16-Dec-2017 05:57:53 UTC] PHP Fatal error:  Class 'wpdb' not found in /home/drlongski/public_html/wp-includes/load.php on line 371

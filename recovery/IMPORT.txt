@@ -1,0 +1,32 @@
+DATABASE RECONSTRUCTION - LOCAL XAMPP
+
+This is a new seed database for the surviving WordPress 4.5.10 files.
+It does not contain recovered original posts, settings, users, or media records.
+
+1. In phpMyAdmin, create an EMPTY database named wpdb,
+   using utf8mb4_unicode_ci, matching DB_NAME in the existing wp-config.php.
+2. Select that database and import drlongsk_wordpress.sql.
+   The SQL deliberately has no CREATE DATABASE, USE, DROP or TRUNCATE.
+   Do not import into a database containing existing wp_ tables.
+3. Ensure DB_USER, DB_PASSWORD and DB_HOST in wp-config.php match your
+   local XAMPP MySQL credentials. The generator has not changed this file.
+4. Open http://localhost/public_html_bk2/ and log in using LOCAL-LOGIN.txt.
+5. Change the admin password and email. Review the four placeholder pages.
+
+The original longskinclinic theme is selected. Home uses page-home.php.
+TopMenu contains Home, About Us, Services and Contact Us. These page titles
+are a reconstruction, not proof of the original navigation.
+Existing images/uploads are untouched; old attachment records are unavailable.
+Permalinks use WordPress defaults to avoid depending on rewrite configuration.
+Search indexing is discouraged via blog_public=0; this is not access control.
+
+KNOWN FILE ISSUES (not fixed by SQL)
+- Theme functions.php uses a short PHP opening tag, requiring short_open_tag
+  or a code correction to <?php.
+- header.php references /js/jquery.js and /js/jquery.cycle.all.latest.js,
+  but the js directory is absent from this copy.
+- WordPress 4.5.10 may require compatibility work on the installed PHP version.
+
+No database import or browser runtime check has been performed.
+Keep the recovery directory and login file private; remove before hosting.
+build-sql.php is an offline CLI tool and generates a NEW password each run.

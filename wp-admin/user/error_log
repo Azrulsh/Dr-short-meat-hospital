@@ -1,0 +1,2 @@
+[25-Nov-2017 04:08:40 UTC] PHP Fatal error:  Call to undefined function __() in /home/drlongski/public_html/wp-admin/user/menu.php on line 10
+[25-Nov-2017 04:10:00 UTC] PHP Fatal error:  Call to undefined function __() in /home/drlongski/public_html/wp-admin/user/menu.php on line 10

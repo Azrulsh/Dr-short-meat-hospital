@@ -1,0 +1,614 @@
+/*
+Theme Name: Dr. Short Meat Hospital
+Description: A custom theme for Dr. Short Meat Hospital
+Author: RavingCode
+Author URI: http://www.ravingcode.com
+Version: 1.0
+http://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+*/
+
+@charset "utf-8";
+@font-face {
+    font-family: 'MyriadWebProRegular';
+    src: url('fonts/myriadwebpro-webfont.eot');
+    src: url('fonts/myriadwebpro-webfont.eot?#iefix') format('embedded-opentype'),
+         url('fonts/myriadwebpro-webfont.woff') format('woff'),
+         url('fonts/myriadwebpro-webfont.ttf') format('truetype'),
+         url('fonts/myriadwebpro-webfont.svg#MyriadWebProRegular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'MyriadWebProCondensed';
+    src: url('fonts/myriadwebpro-condensed-webfont.eot');
+    src: url('fonts/myriadwebpro-condensed-webfont.eot?#iefix') format('embedded-opentype'),
+         url('fonts/myriadwebpro-condensed-webfont.woff') format('woff'),
+         url('fonts/myriadwebpro-condensed-webfont.ttf') format('truetype'),
+         url('fonts/myriadwebpro-condensed-webfont.svg#MyriadWebProCondensed') format('svg');
+    font-weight: normal;
+    font-style: normal;
+
+}
+/* CSS Document */
+html,body,h1,h2,h3,h4,h5,h6,p,img,ul,ol,li,form,fieldset,textarea,table
+{
+margin:0;
+padding:0;
+border:0 none;
+}
+html, body{width:100%; height:100%;}
+.clearfix:after
+{
+content:".";
+display:block;
+height:0;
+clear:both;
+visibility:hidden;
+}
+body
+{
+background:#ededed;
+text-align:center;
+}
+#wrapper
+{
+width:840px;
+margin:0 auto;
+text-align:left;
+background:#fff;
+}
+.hospital-message-banner
+{
+box-sizing:border-box;
+min-height:289px;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:32px;
+background:linear-gradient(135deg,#800020,#96213f);
+color:#fff;
+font:bold 36px 'MyriadWebProCondensed',Arial,sans-serif;
+text-align:center;
+}
+#header
+{
+position:relative;
+width:840px;
+height:108px;
+background:url(images/header-bg.jpg) 0 0 no-repeat;
+}
+#header h1
+{
+font:bold 26px 'MyriadWebProCondensed', Arial, sans-serif;
+color:#5a5858;
+line-height:38px;
+float:left;
+display:inline;
+text-transform:uppercase;
+margin:55px 0 0 20px;
+letter-spacing:-1px;
+}
+#header h1 a
+{
+color:#5a5858;
+text-decoration:none;
+}
+#header p
+{
+font:bold 11px 'MyriadWebProRegular', Arial, sans-serif;
+color:#5a5858;
+line-height:13px;
+text-transform:uppercase;
+float:right;
+display:inline;
+margin:10px 0 0 20px;
+}
+#header p span
+{
+font-size:12px;
+color:#800020;
+}
+#header #menu-topmenu
+{
+position:absolute;
+right:20px;
+bottom:8px;
+width:390px;
+display:flex;
+flex-wrap:nowrap;
+align-items:center;
+justify-content:space-between;
+gap:20px;
+list-style:none;
+margin:0;
+padding:0;
+}
+.hospital-social
+{
+position:absolute;
+top:51px;
+right:20px;
+width:390px;
+display:flex;
+justify-content:center;
+gap:16px;
+align-items:center;
+}
+.hospital-social-item
+{
+display:inline-flex;
+align-items:center;
+gap:5px;
+color:#800020;
+font:12px Arial,sans-serif;
+white-space:nowrap;
+}
+#header #menu-topmenu li
+{
+font:bold 13px 'MyriadWebProRegular', Arial, sans-serif;
+color:#5a5858;
+margin:0;
+white-space:nowrap;
+text-transform:uppercase;
+}
+#header #menu-topmenu li a
+{
+color:#5a5858;
+text-decoration:none;
+}
+#header #menu-topmenu li a:hover, #header #menu-topmenu li.current_page_item a{color:#800020;}
+#social
+{
+width:335px;
+height:21px;
+background:url(images/social-bg.jpg) 0 0 no-repeat;
+clear:right;
+float:right;
+display:inline;
+margin:23px 20px 0 0;
+padding:6px 0 0 10px;
+}
+#social .twitter
+{
+width:148px;
+height:16px;
+background:url(images/twitter.png) 0 0 no-repeat;
+float:left;
+display:inline;
+}
+#social .facebook
+{
+width:154px;
+height:16px;
+background:url(images/facebook.png) 0 0 no-repeat;
+float:left;
+display:inline;
+margin:-1px 0 0 20px;
+}
+#social .twitter span, #social .facebook span{display:none;}
+#banner
+{
+width:840px;
+height:289px;
+overflow:hidden;
+clear:both;
+float:left;
+display:inline;
+position:relative;
+background:#fff;
+border-bottom:1px solid #ededed;
+}
+#banner-desc
+{
+width:314px;
+height:209px;
+float:left;
+display:inline;
+background:linear-gradient(180deg, #96213f 0%, #800020 100%);
+padding:80px 25px 0 25px;
+}
+#banner-desc h2
+{
+font:bold 18px "Century Gothic", Arial, Helvetica, sans-serif;
+color:#fff;
+line-height:20px;
+margin:0 0 20px 0;
+text-transform:uppercase;
+}
+#banner-desc p
+{
+font:14px 'MyriadWebProRegular', Arial, Helvetica, sans-serif;
+color:#fff;
+line-height:18px;
+}
+#banner ul
+{
+width:476px;
+height:289px;
+list-style:none;
+overflow:hidden;
+float:left;
+display:inline;
+}
+#main
+{
+width:840px;
+background:url(images/columns-bg.jpg) 0 0 repeat-y;
+}
+#columns
+{
+width:840px;
+background:url(images/main-bg.jpg) 0 0 repeat-x;
+padding:0 0 30px 0;
+}
+#columns h2
+{
+font:bold 28px 'MyriadWebProCondensed', Arial, sans-serif;
+color:#800020;
+text-transform:uppercase;
+letter-spacing:-1px;
+line-height:24px;
+margin:25px 0 18px 0;
+}
+#columns h2 small
+{
+font:bold 11px 'MyriadWebProRegular', Arial, sans-serif;
+color:#5a5858;
+letter-spacing:0;
+}
+#columns p
+{
+font:12px Arial, Helvetica, sans-serif;
+color:#6f797c;
+line-height:18px;
+}
+#columns img
+{
+border:1px solid #ededed;
+margin:0 0 10px 0;
+}
+#columns ul{list-style:none;}
+#columns ul li
+{
+font:bold 12px Arial, Helvetica, sans-serif;
+color:#6f797c;
+line-height:14px;
+border-bottom:1px solid #ededed;
+padding:8px 0;
+}
+#columns ul li a
+{
+width:100%;
+color:#6f797c;
+text-decoration:none;
+display:block;
+cursor:default;
+}
+#columns ul li a:hover
+{
+color:#a52a4a;
+background:none;
+}
+#columns table
+{
+width:100%;
+border-top:1px solid #cfcccc;
+border-bottom:1px solid #cfcccc;
+font:11px Arial, Helvetica, sans-serif;
+color:#6f797c;
+line-height:13px;
+}
+#columns table tr.odd td{background:#ededed;}
+#columns a.more
+{
+font:11px Arial, Helvetica, sans-serif;
+color:#6f797c;
+text-transform:uppercase;
+text-decoration:none;
+border:1px solid #cfcccc;
+padding:3px 5px;
+float:right;
+display:inline;
+margin:20px 0 0 0;
+}
+#columns a.more:hover
+{
+background:#800020;
+border:1px solid #800020;
+color:#fff;
+}
+#col-1
+{
+width:240px;
+float:left;
+display:inline;
+padding:0 20px;
+}
+#col-2
+{
+width:240px;
+float:left;
+display:inline;
+padding:0 20px;
+}
+#col-3
+{
+width:240px;
+float:left;
+display:inline;
+padding:0 20px;
+}
+#content
+{
+width:840px;
+clear:both;
+background:url(images/content-bg.jpg) 0 0 repeat-y;
+}
+#left
+{
+width:236px;
+float:left;
+display:inline;
+padding:25px 0 0 0;
+}
+#left h2
+{
+font:bold 13px Arial, Helvetica, sans-serif;
+color:#800020;
+text-transform:uppercase;
+margin:0 20px 10px 20px;
+}
+#left h4{display:none;}
+#left p
+{
+font:12px Arial, Helvetica, sans-serif;
+color:#5a5858;
+line-height:18px;
+margin:0 20px 10px 20px;
+}
+#left iframe{margin:0 0 20px 20px;}
+#right
+{
+width:604px;
+float:left;
+display:inline;
+padding:20px 0 0 0;
+}
+#right h1
+{
+font:bold 28px 'MyriadWebProRegular', Arial, Helvetica, sans-serif;
+color:#800020;
+line-height:30px;
+background:url(images/dots.jpg) 0 bottom repeat-x;
+padding:0 0 10px 0;
+margin:0 20px 10px 20px;
+}
+#right img
+{
+max-width:100%;
+height:auto;
+box-sizing:border-box;
+}
+#right img[src*="/images/otoscope.jpg"]
+{
+display:block;
+width:100%;
+max-width:564px;
+max-height:260px;
+object-fit:contain;
+margin:0 auto;
+}
+#right h2 
+{
+font:bold 20px 'MyriadWebProRegular', Arial, Helvetica, sans-serif;
+color:#800020;
+line-height: 22px;
+margin:0 20px 10px 20px;
+}
+#right h3
+{
+font:bold 16px 'MyriadWebProRegular', Arial, Helvetica, sans-serif;
+color:#800020;
+line-height:18px;
+margin:0 20px 10px 20px;
+}
+#right p
+{
+font:12px Arial, Helvetica, sans-serif;
+color:#5a5858;
+line-height:18px;
+margin:0 20px 20px 20px;
+}
+#right img
+{
+border:1px solid #ededed;
+padding:5px;
+}
+#right img.none
+{
+border:none;
+padding:0;
+}
+#right ul{margin:0 20px 30px 40px;}
+#right ul li
+{
+font:12px Arial, Helvetica, sans-serif;
+color:#5a5858;
+line-height:18px;
+margin:0 0 5px 0;
+}
+#map
+{
+width::564px;
+height:300px;
+margin:0 20px 20px 20px;
+}
+.mapp-canvas-panel{margin:0 20px 20px 17px;}
+#bubble
+{
+font:12px Arial, Helvetica, sans-serif;
+color:#5a5858;
+}
+#footer
+{
+width:800px;
+height:47px;
+background:url(images/footer-bg.jpg) 0 0 no-repeat;
+clear:both;
+font:11px 'MyriadWebProRegular', Arial, sans-serif;
+color:#999999;
+line-height:13px;
+text-transform:uppercase;
+padding:23px 20px 0 20px;
+}
+#footer p.copyright
+{
+width:50%;
+float:left;
+display:inline;
+}
+#footer p.credential
+{
+width:50%;
+float:right;
+display:inline;
+text-align:right;
+}
+#footer p a
+{
+color:#999999;
+text-decoration:none;
+}
+#footer p a:hover{color:#000;}
+
+/* =WordPress Core
+-------------------------------------------------------------- */
+.alignnone {
+    margin: 0 20px 20px 0;
+}
+
+.aligncenter, div.aligncenter {
+    display:block;
+    margin: 5px auto 5px auto;
+}
+
+.alignright {
+    float:right;
+    margin: 5px 0 20px 20px;
+}
+
+.alignleft {
+    float:left;
+    margin: 5px 20px 20px 0;
+}
+
+.aligncenter {
+    display: block;
+    margin: 5px auto 5px auto;
+}
+
+a img.alignright {
+    float:right;
+    margin: 5px 0 20px 20px;
+}
+
+a img.alignnone {
+    margin: 5px 20px 20px 0;
+}
+
+a img.alignleft {
+    float:left;
+    margin: 5px 20px 20px 0;
+}
+
+a img.aligncenter {
+    display: block;
+    margin-left: auto;
+    margin-right: auto
+}
+
+.wp-caption {
+    background: #fff;
+    border: 1px solid #f0f0f0;
+    max-width: 96%; /* Image does not overflow the content area */
+    padding: 5px 3px 10px;
+    text-align: center;
+}
+
+.wp-caption.alignnone {
+    margin: 5px 20px 20px 0;
+}
+
+.wp-caption.alignleft {
+    margin: 5px 20px 20px 0;
+}
+
+.wp-caption.alignright {
+    margin: 5px 0 20px 20px;
+}
+
+.wp-caption img {
+    border: 0 none;
+    height: auto;
+    margin:0;
+    max-width: 98.5%;
+    padding:0;
+    width: auto;
+}
+
+.wp-caption p.wp-caption-text {
+    font-size:11px;
+    line-height:17px;
+    margin:0;
+    padding:0 4px 5px;
+}
+/** Style the tweets */
+.twitter-box
+{
+background:url(images/twitter-bg.png) 20px 20px no-repeat;
+padding:20px 0 20px 70px;
+border-bottom:1px solid #ededed;
+border-top:1px solid #ededed;
+margin:20px 0;
+}
+.twitter-box p{margin:0 !important;}
+.twitter-box ul{list-style:none;}
+.twitter-box ul li
+{
+font:12px Arial, Helvetica, sans-serif;
+color:#5a5858;
+line-height:14px;
+margin:0 20px 0 0;
+}
+.twitter-box a
+{
+font:11px 'MyriadWebProRegular', Arial, Helvetica, sans-serif;
+color:#5a5858;
+line-height:13px;
+text-transform:uppercase;
+text-decoration:none;
+}
+.twitter-box a:hover{text-decoration:underline;}
+.twitters {
+  overflow: auto;
+}
+.twitters ul {
+  list-style: none;
+  padding: 0;
+  white-space: nowrap;
+}
+
+.twitters span.prefix {
+  font-weight: bold;
+}
+
+.twitters span.time {
+  font-style: italic;
+  color: #c5c5c5;
+}
+
+.twitters span.status {
+  font-style: italic;
+}

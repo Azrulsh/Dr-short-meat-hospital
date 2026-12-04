@@ -1,0 +1,4 @@
+[25-Nov-2017 04:06:10 UTC] PHP Fatal error:  Call to undefined function _e() in /home/drlongski/public_html/wp-content/themes/twentyfifteen/author-bio.php on line 12
+[25-Nov-2017 04:07:48 UTC] PHP Fatal error:  Call to undefined function get_header() in /home/drlongski/public_html/wp-content/themes/twentyfifteen/404.php on line 10
+[25-Nov-2017 04:10:25 UTC] PHP Fatal error:  Call to undefined function _e() in /home/drlongski/public_html/wp-content/themes/twentyfifteen/author-bio.php on line 12
+[25-Nov-2017 04:13:30 UTC] PHP Fatal error:  Call to undefined function do_action() in /home/drlongski/public_html/wp-content/themes/twentyfifteen/footer.php on line 23
