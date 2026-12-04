@@ -8,15 +8,6 @@
 <link rel="pingback" href="<?php bloginfo( 'pingback_url' ); ?>" />
 <?php if ( is_singular() && get_option( 'thread_comments' ) ) wp_enqueue_script( 'comment-reply' ); ?>
 <?php wp_head(); ?>
-<script type="text/javascript" src="<?php bloginfo('url'); ?>/js/jquery.js"></script>
-<script type="text/javascript" src="<?php bloginfo('url'); ?>/js/jquery.cycle.all.latest.js"></script>
-<script type="text/javascript">
-	$(document).ready(function() { 		
-		$('#banner ul').cycle({
-			fx: 'fade'
-		});
-    }); 
-</script>
 <style type="text/css">
 html { margin-top:0px !important; }
 * html body { margin-top:0px !important; }
