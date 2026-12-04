@@ -1,6 +1,6 @@
 <?php get_header(); ?>
 		<div id="banner">
-			<div class="hospital-message-banner">A men's GREATEST asset is her Hair!</div>
+			<div class="hospital-message-banner">A men's GREATEST asset is his Hair!</div>
 		</div>
 		<div id="main" class="clearfix">
 			<div id="columns" class="clearfix">
