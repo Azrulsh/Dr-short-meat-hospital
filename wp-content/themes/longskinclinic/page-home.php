@@ -10,10 +10,7 @@ get_header(); ?>
 				<p>Welcome to Dr. Short Hair Hospital. A little humour, a lot of hair ambition.</p>
 			</div>
 			<ul class="aviaslider" id="frontpage-slider">
-				<!--<li><a href="<?php bloginfo('url'); ?>/ndyag-laser-treatment"><img src="<?php bloginfo('url'); ?>/images/promo.png" alt="" width="476" height="289" /></a></li>
-				<li><a href="javascript:void(0);"><img src="<?php bloginfo('url'); ?>/images/slide1.png" alt="" width="476" height="289" /></a></li>-->
-				<li><img src="<?php echo esc_url( home_url( '/images/man-applying-hair-oil.png' ) ); ?>" alt="Man applying hair oil and massaging his scalp" width="476" height="289" style="object-fit:cover;object-position:center 35%;" /></li>
-				<!--<li><a href="javascript:void(0);"><img src="<?php bloginfo('url'); ?>/images/slide3.png" alt="" width="476" height="289" /></a></li>-->
+				<li><img src="<?php echo esc_url( home_url( '/images/man-applying-hair-oil.webp' ) ); ?>" alt="Man applying hair oil and massaging his scalp" width="476" height="289" style="object-fit:cover;object-position:center 35%;" /></li>
 			</ul>
 		</div>
 		<div id="main" class="clearfix">

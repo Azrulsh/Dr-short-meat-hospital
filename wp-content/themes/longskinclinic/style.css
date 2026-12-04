@@ -441,7 +441,7 @@ margin:0 0 5px 0;
 }
 #map
 {
-width::564px;
+width:564px;
 height:300px;
 margin:0 20px 20px 20px;
 }
@@ -658,3 +658,49 @@ text-decoration:none;
 #right .hospital-contact-map { margin:0 20px 24px; }
 #right .hospital-contact-map iframe { display:block; width:100%; height:380px; border:0; }
 #right .hospital-contact-map p { margin:14px 0 0; font-size:13px; line-height:20px; }
+/* Fluid shell and mobile layouts. */
+body { font-size:16px; }
+#wrapper { width:100%; max-width:840px; }
+#header, #banner, #main, #columns, #content, #footer { width:100%; box-sizing:border-box; }
+#banner { display:flex; height:auto; float:none; }
+#banner-desc { width:43.333333%; min-height:289px; height:auto; padding:50px 25px 25px; box-sizing:border-box; float:none; }
+#banner ul { width:56.666667%; float:none; flex-shrink:0; }
+#banner ul li { height:100%; }
+#banner ul img { display:block; width:100%; height:100%; object-fit:cover; }
+#content { display:flex; align-items:flex-start; }
+#left { width:28.095238%; float:none; display:block; flex-shrink:0; }
+#right { width:71.904762%; float:none; display:block; min-width:0; }
+#footer { height:auto; min-height:70px; }
+#footer p.copyright { width:100%; float:none; line-height:20px; }
+#right p, #right ul li, #right .about-profile p, #right .hair-services p,
+#right .hair-services ul li, #left .about-hours dl, #left .about-hours p,
+#columns .hospital-overview p, #columns .hospital-overview li,
+#columns .hospital-overview table { font-size:16px; line-height:1.5; }
+#right .about-gallery figcaption, #right .hospital-contact-map p { font-size:14px; line-height:1.5; }
+#right .hospital-contact-map iframe { max-width:100%; }
+#right p, #right li, #left dd { overflow-wrap:break-word; }
+@media (max-width:800px) {
+    #main, #columns { background:none; }
+    #header { height:auto; padding:22px 20px 16px; display:flex; flex-direction:column; align-items:center; gap:12px; }
+    #header h1 { float:none; display:block; margin:0; text-align:center; font-size:26px; line-height:1.2; }
+    #header p { float:none; margin:0; text-align:center; line-height:1.5; }
+    #header #menu-topmenu { position:static; width:100%; max-width:430px; gap:10px; flex-wrap:wrap; justify-content:center; margin:4px 0 0; }
+    #header #menu-topmenu li { font-size:14px; }
+    #header #menu-topmenu a { display:block; padding:8px; }
+    #columns .hospital-overview { grid-template-columns:1fr; gap:30px; }
+    #columns .hospital-overview .hospital-team { max-width:420px; }
+}
+@media (max-width:640px) {
+    #banner { flex-direction:column; }
+    #banner-desc { width:100%; min-height:0; padding:28px 20px; }
+    #banner-desc h2 { font-size:22px; line-height:1.3; margin-bottom:12px; }
+    #banner-desc p { font-size:16px; line-height:1.5; }
+    #banner ul { width:100%; height:auto; aspect-ratio:476/289; }
+    #banner ul li { height:100%; }
+    #content { flex-direction:column; background:none; }
+    #right { width:100%; order:0; }
+    #left { width:100%; order:1; border-top:1px solid #ededed; padding-bottom:20px; }
+    #right .about-doctor { float:none; display:block; width:180px; margin:0 0 18px; }
+    #right .hospital-contact-map iframe { height:320px; }
+    #footer { padding:20px; }
+}

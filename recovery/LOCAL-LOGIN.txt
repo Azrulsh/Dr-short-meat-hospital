@@ -1,5 +1,0 @@
-LOCAL RECOVERY ONLY
-URL: http://localhost/Dr-short-meat-hospital/wp-login.php
-Username: recovery_admin
-Password: Local-89f78c82d4135e709abce693
-Change this password and admin email after login. Keep this file private and remove before hosting.

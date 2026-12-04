@@ -1,0 +1,10 @@
+# Local credentials and private recovery artifacts.
+/wp-config.php
+/recovery/*
+!/recovery/.htaccess
+!/recovery/IMPORT.txt
+!/recovery/README.md
+*.log
+error_log
+**/error_log
+*.sql

@@ -1,3 +1,12 @@
+# Project protections live outside the WordPress-managed block.
+Options -Indexes
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule (^|/)\.(git|svn|hg)(/|$) - [F,L,NC]
+</IfModule>
+<FilesMatch "(?i)^(wp-config\.php|error_log|.*\.(log|sql|bak|bin))$">
+Require all denied
+</FilesMatch>
 
 # BEGIN WordPress
 # The directives (lines) between "BEGIN WordPress" and "END WordPress" are

@@ -1,8 +1,0 @@
-[08-Jul-2016 08:25:46 Asia/Kuala_Lumpur] PHP Fatal error:  Call to undefined function add_theme_support() in /home/drlongski/public_html/wp-content/themes/longskinclinic/functions.php on line 3
-[08-Jul-2016 14:10:25 Asia/Kuala_Lumpur] PHP Fatal error:  Call to undefined function add_theme_support() in /home/drlongski/public_html/wp-content/themes/longskinclinic/functions.php on line 3
-[08-Jul-2016 15:26:47 Asia/Kuala_Lumpur] PHP Fatal error:  Call to undefined function add_theme_support() in /home/drlongski/public_html/wp-content/themes/longskinclinic/functions.php on line 3
-[03-Aug-2016 11:17:32 Asia/Kuala_Lumpur] PHP Fatal error:  Call to undefined function add_theme_support() in /home/drlongski/public_html/wp-content/themes/longskinclinic/functions.php on line 3
-[06-Aug-2016 15:06:25 Asia/Kuala_Lumpur] PHP Fatal error:  Call to undefined function add_theme_support() in /home/drlongski/public_html/wp-content/themes/longskinclinic/functions.php on line 3
-[08-Aug-2016 01:03:19 Asia/Kuala_Lumpur] PHP Fatal error:  Call to undefined function language_attributes() in /home/drlongski/public_html/wp-content/themes/longskinclinic/header.php on line 2
-[11-Aug-2016 04:27:48 Asia/Kuala_Lumpur] PHP Fatal error:  Call to undefined function add_theme_support() in /home/drlongski/public_html/wp-content/themes/longskinclinic/functions.php on line 3
-[11-Aug-2016 07:53:59 Asia/Kuala_Lumpur] PHP Fatal error:  Call to undefined function add_theme_support() in /home/drlongski/public_html/wp-content/themes/longskinclinic/functions.php on line 3

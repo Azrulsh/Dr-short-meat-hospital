@@ -1,4 +1,0 @@
-[04-Jan-2017 12:10:11 Asia/Kuala_Lumpur] PHP Warning:  require(ABSPATHWPINC/option.php): failed to open stream: No such file or directory in /home/drlongski/public_html/wp-includes/functions.php on line 8
-[04-Jan-2017 12:10:11 Asia/Kuala_Lumpur] PHP Warning:  require(ABSPATHWPINC/option.php): failed to open stream: No such file or directory in /home/drlongski/public_html/wp-includes/functions.php on line 8
-[04-Jan-2017 12:10:11 Asia/Kuala_Lumpur] PHP Fatal error:  require(): Failed opening required 'ABSPATHWPINC/option.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/drlongski/public_html/wp-includes/functions.php on line 8
-[23-Mar-2017 23:04:36 Asia/Kuala_Lumpur] PHP Fatal error:  Call to undefined function _deprecated_file() in /home/drlongski/public_html/wp-includes/registration-functions.php on line 7

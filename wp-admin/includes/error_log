@@ -1,2 +1,0 @@
-[20-Aug-2016 00:39:15 Asia/Kuala_Lumpur] PHP Fatal error:  Class 'WP_Filesystem_Base' not found in /home/drlongski/public_html/wp-admin/includes/class-wp-filesystem-ftpext.php on line 17
-[01-Jan-2017 02:50:13 Asia/Kuala_Lumpur] PHP Fatal error:  Class 'WP_Filesystem_Base' not found in /home/drlongski/public_html/wp-admin/includes/class-wp-filesystem-ftpext.php on line 17
