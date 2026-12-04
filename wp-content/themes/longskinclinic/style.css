@@ -114,7 +114,9 @@ color:#800020;
 {
 position:absolute;
 right:20px;
-bottom:8px;
+top:calc(50% + 20px);
+bottom:auto;
+transform:translateY(-50%);
 width:390px;
 display:flex;
 flex-wrap:nowrap;
@@ -684,7 +686,7 @@ body { font-size:16px; }
     #header { height:auto; padding:22px 20px 16px; display:flex; flex-direction:column; align-items:center; gap:12px; }
     #header h1 { float:none; display:block; margin:0; text-align:center; font-size:26px; line-height:1.2; }
     #header p { float:none; margin:0; text-align:center; line-height:1.5; }
-    #header #menu-topmenu { position:static; width:100%; max-width:430px; gap:10px; flex-wrap:wrap; justify-content:center; margin:4px 0 0; }
+    #header #menu-topmenu { position:static; top:auto; bottom:auto; transform:none; width:100%; max-width:430px; gap:10px; flex-wrap:wrap; justify-content:center; margin:4px 0 0; }
     #header #menu-topmenu li { font-size:14px; }
     #header #menu-topmenu a { display:block; padding:8px; }
     #columns .hospital-overview { grid-template-columns:1fr; gap:30px; }
@@ -703,4 +705,16 @@ body { font-size:16px; }
     #right .about-doctor { float:none; display:block; width:180px; margin:0 0 18px; }
     #right .hospital-contact-map iframe { height:320px; }
     #footer { padding:20px; }
+}
+/* Natural portrait flow with compact paragraph spacing. */
+#right .about-profile .about-doctor { float:left; width:180px; margin:0 20px 10px 0; }
+#right .about-profile p { margin:0 0 12px; }
+#right .about-profile .about-detail { clear:both; }
+@media (max-width:640px) {
+    #right .about-profile .about-doctor { float:none; margin:0 0 14px; }
+}
+#right .about-profile .about-doctor-frame { float:left; width:180px; margin:0 20px 10px 0; }
+#right .about-profile .about-doctor-frame .about-doctor { float:none; display:block; margin:0; }
+@media (max-width:640px) {
+    #right .about-profile .about-doctor-frame { float:none; margin:0 0 14px; }
 }
